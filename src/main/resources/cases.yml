@@ -1,0 +1,50 @@
+cases:
+  scroll_case:
+    title: "<gradient:#FFE27A:#FF9A1F><bold>CASE"
+    subtitle: "<white>SCROLL CASE"
+    key-item: "TRIPWIRE_HOOK"
+    box-item: "ENDER_CHEST"   # item form of the case: right-click or place it to open instantly
+    spin-duration-ticks: 120
+    rarities:
+      R:
+        color: "#55FFFF"
+        label: "<aqua>R"
+      SR:
+        color: "#AA00AA"
+        label: "<dark_purple>SR"
+      SSR:
+        color: "#FFAA00"
+        label: "<gold>SSR"
+    rewards:
+      iron:
+        rarity: "R"
+        weight: 60.0
+        display-name: "<white>Iron Ingot x16"
+        footer-text: "<aqua>Iron x16"
+        material: "IRON_INGOT"
+        commands:
+          - "give %player% iron_ingot 16"
+      diamond:
+        rarity: "R"
+        weight: 30.0
+        display-name: "<white>Diamond x3"
+        footer-text: "<aqua>Diamond x3"
+        material: "DIAMOND"
+        commands:
+          - "give %player% diamond 3"
+      emerald:
+        rarity: "SR"
+        weight: 8.0
+        display-name: "<white>Emerald Block x4"
+        footer-text: "<light_purple>Emerald Blk x4"
+        material: "EMERALD_BLOCK"
+        commands:
+          - "give %player% emerald_block 4"
+      star:
+        rarity: "SSR"
+        weight: 2.0
+        display-name: "<white>Nether Star"
+        footer-text: "<gold>Nether Star"
+        material: "NETHER_STAR"
+        commands:
+          - "give %player% nether_star 1"

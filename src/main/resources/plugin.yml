@@ -1,0 +1,15 @@
+name: HoloCase
+main: dev.cipherdev.holocase.HoloCasePlugin
+version: '${version}'
+api-version: '26.3'
+description: CS2-style 3D case opening using display entities
+commands:
+  holocase:
+    description: HoloCase main command
+    usage: /holocase <open|givekey|bind|unbind|blocks|list|reload>
+    aliases: [hcase]
+permissions:
+  holocase.open:
+    default: true
+  holocase.admin:
+    default: op

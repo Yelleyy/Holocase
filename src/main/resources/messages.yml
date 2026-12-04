@@ -1,0 +1,59 @@
+# All texts support MiniMessage (https://docs.advntr.dev/minimessage/format.html).
+# Placeholders in {braces} are filled in by the plugin. Edit, then run /holocase reload.
+
+general:
+  no-permission: "<red>You don't have permission."
+  players-only: "<red>This command can only be used by players."
+  unknown-case: "<red>Unknown case. Use <white>/holocase list</white>."
+  unknown-player-or-case: "<red>Unknown player or case."
+  usage: "<gray>/holocase <open <case>|givekey <player> <case> [n]|givebox <player> <case> [n]|bind <case>|unbind|blocks|list|reload>"
+  reloaded: "<green>Reloaded {count} case(s) and messages."
+  cases-list: "<gold>Cases: <white>{cases}"
+
+open:
+  already-open: "<red>You already have a case open."
+  stand-still: "<red>Stand still on the ground to open a case."
+  step-back: "<red>Step back a little - something is right in front of you."
+  need-key: "<red>You need a key for this case."
+
+keys:
+  item-name: "<!italic>{title} <white>Key"
+  item-lore: "<!italic><gray>Opens: {subtitle}"
+  usage: "<gray>Usage: /holocase givekey <player> <case> [amount]"
+  bad-amount: "<red>Amount must be a number."
+  given: "<green>Gave {amount} key(s) for {case} to {player}."
+
+box:
+  item-name: "<!italic>{title} <white>Box"
+  item-lore: "<!italic><gray>Right-click or place it to open: {subtitle}"
+  usage: "<gray>Usage: /holocase givebox <player> <case> [amount]"
+  given: "<green>Gave {amount} box(es) of {case} to {player}."
+
+ui:
+  button-open: "<bold>OPEN"
+  button-rates: "<bold>RATES"
+  button-back: "<bold>BACK"
+  button-close: "<bold>CLOSE"
+  hint-with-key: "<gray>Press <green><bold>OPEN</bold></green> to open  <dark_gray>|</dark_gray>  keys: <yellow>{keys}</yellow>"
+  hint-no-key: "<gray>You need a <red>key</red> to open this case"
+  reveal: "{rarity}  {name}"
+
+rates:
+  line: "{rarity} <reset><white>{name}</white> <dark_gray>-</dark_gray> <yellow>{percent}</yellow>"
+  summary-entry: "{rarity} <white>{percent}</white>"
+  more: "<gray>+{count} more"
+
+blocks:
+  bind-prompt: "<yellow>Right-click a block within 30 seconds to make it open <white>{case}</white>."
+  unbind-prompt: "<yellow>Right-click a case block within 30 seconds to unbind it."
+  bind-usage: "<red>Usage: /holocase bind <case>  (see /holocase list)"
+  bound: "<green>Bound <white>{block}</white> at {x} {y} {z} to case <white>{case}</white>."
+  unbound: "<green>Block unbound."
+  not-a-case-block: "<red>That block was not a case block."
+  case-missing: "<red>This case no longer exists."
+  removed: "<yellow>Case block removed and unbound."
+  none: "<gray>No case blocks bound yet."
+  entry: "<gray>{world} {x} {y} {z} <white>-> {case}"
+
+delivery:
+  pending-delivered: "<gold>Your unclaimed case reward was delivered: <white>{reward}"
